@@ -1,0 +1,22 @@
+{
+  "name": "chapter3",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index",
+    "dev": "vite index",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "nodemon": "^3.1.10",
+    "vite": "^7.1.4"
+  },
+  "dependencies": {
+    "date-fns": "^4.1.0",
+    "uuid": "^12.0.0"
+  }
+}

@@ -1,0 +1,23 @@
+CHAPTER 2
+file systems.
+
+we start by importing  the module 
+const=require('fs)
+
+
+
+ this line was appended using the append method 
+
+ this line was appended using the append method 
+
+ this line was appended using the append method 
+
+ this line was appended using the append method 
+
+ this line was appended using the append method 
+
+ this line was appended using the append method 
+
+ this line was appended using the append method 
+
+ this line was appended using the append method 
